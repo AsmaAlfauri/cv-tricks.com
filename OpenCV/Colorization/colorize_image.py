@@ -1,4 +1,5 @@
 # Script is based on https://github.com/richzhang/colorization/blob/master/colorization/colorize.py
+import utils.session
 import numpy as np
 import argparse
 import cv2 as cv
